@@ -1,6 +1,6 @@
 /* A&H Cakes — shared styles */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1110);--blush:light-dark(#f9dfe3,#2b1919);--soft:light-dark(#fdf0f2,#241515);--ink:light-dark(#2a1714,#f8eaea);--muted:light-dark(#6e5551,#cdb3b0);--accent:light-dark(#c8203c,#ff6f86);--line:light-dark(#efd2d7,#3e2827);--cocoa:#2a1714;--on-cocoa:#fbeef0;--card:light-dark(#fff,#221414)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:only light;--bg:light-dark(#fff,#1b1110);--blush:light-dark(#f9dfe3,#2b1919);--soft:light-dark(#fdf0f2,#241515);--ink:light-dark(#2a1714,#f8eaea);--muted:light-dark(#6e5551,#cdb3b0);--accent:light-dark(#c8203c,#ff6f86);--line:light-dark(#efd2d7,#3e2827);--cocoa:#2a1714;--on-cocoa:#fbeef0;--card:light-dark(#fff,#221414)}
+:root[data-theme=light]{color-scheme:only light}:root[data-theme=dark]{color-scheme:only light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
