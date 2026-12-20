@@ -1,0 +1,12 @@
+{
+  "name": "A&H Cakes",
+  "short_name": "A&H Cakes",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ],
+  "theme_color": "#c8203c",
+  "background_color": "#f9dfe3",
+  "display": "standalone",
+  "start_url": "/"
+}
