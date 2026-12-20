@@ -59,7 +59,7 @@ if (form) {
   const minD = new Date(); minD.setDate(minD.getDate() + 7);
   $('fDate').min = minD.getFullYear() + '-' + String(minD.getMonth() + 1).padStart(2, '0') + '-' + String(minD.getDate()).padStart(2, '0');
   const build = () => {
-    const lines = ["Hi A&H Cakes! I'd like to place an order.", '', 'Name: ' + f('fName'), 'Occasion: ' + f('fOcc'), 'Item: ' + f('fItem')];
+    const lines = ["Hi A&H Cakes! I'd like to place an order.", '', 'Name: ' + f('fName'), 'Phone: ' + f('fPhone'), 'Contact by: ' + f('fReach'), 'Occasion: ' + f('fOcc'), 'Item: ' + f('fItem')];
     if (f('fDate')) lines.push('Delivery date: ' + f('fDate'));
     if (f('fSize')) lines.push('Size: ' + f('fSize'));
     if (f('fFlav')) lines.push('Flavour: ' + f('fFlav'));
@@ -69,10 +69,11 @@ if (form) {
     if (f('fNotes')) lines.push('Design / message: ' + f('fNotes'));
     $('sendBtn').href = wa(lines.join('\n'));
   };
-  form.addEventListener('input', () => { build(); if (f('fName')) $('err').hidden = true; });
+  const ok = () => f('fName') && f('fPhone').replace(/\D/g, '').length >= 10;
+  form.addEventListener('input', () => { build(); if (ok()) $('err').hidden = true; });
   form.addEventListener('change', build);
   form.addEventListener('submit', e => e.preventDefault());
-  $('sendBtn').addEventListener('click', e => { if (!f('fName')) { e.preventDefault(); $('err').hidden = false; $('fName').focus(); } else build(); });
+  $('sendBtn').addEventListener('click', e => { if (!ok()) { e.preventDefault(); $('err').hidden = false; (f('fName') ? $('fPhone') : $('fName')).focus(); } else build(); });
   build();
 }
 
