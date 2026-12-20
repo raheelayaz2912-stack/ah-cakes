@@ -298,3 +298,9 @@ footer .bot{margin-top:40px;padding-top:22px;border-top:1px solid #4a2f2c;displa
 .pstrip .hl{color:var(--accent);font-weight:600}
 @media (max-width:900px){.price-grid{grid-template-columns:1fr}.price-box{padding:20px 16px}}
 @media (max-width:600px){.ptable{min-width:0;font-size:14px}.ptable .sv{display:none}.ptable th,.ptable td{padding:11px 6px}.ptable thead th small{font-size:11px}}
+/* page header photo cards: fit inside the header, centred on the cake */
+.stack-pics{height:340px;width:100%;max-width:520px;justify-self:center}
+.stack-pics img{width:40%;height:auto;object-position:50% 60%}
+.stack-pics img:nth-child(1){left:4%;top:44px}
+.stack-pics img:nth-child(2){left:30%;top:8px}
+.stack-pics img:nth-child(3){right:4%;top:52px}
