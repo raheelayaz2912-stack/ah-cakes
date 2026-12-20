@@ -244,7 +244,7 @@ footer .bot{margin-top:40px;padding-top:22px;border-top:1px solid #4a2f2c;displa
 @media(max-width:480px){.info-grid{grid-template-columns:1fr}}
 /* wallet icons */
 .pay{display:inline-flex;align-items:center;gap:6px;font-weight:600;white-space:nowrap}
-.pay .wi{flex:none;border-radius:6px}
+.pay .wi{flex:none;width:20px;height:20px;border-radius:5px}
 .payrow{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:6px}
 .paynote{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:6px}
 .contact .payrow{margin-top:2px}
