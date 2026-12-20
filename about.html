@@ -27,13 +27,15 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Allura&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap"></noscript>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="A&amp;H Cakes home"><img src="logo-small.png" alt="A&amp;H Cakes logo" width="52" height="52"><span>A&amp;H Cakes</span></a>
+    <a class="brand" href="index.html" aria-label="A&amp;H Cakes home"><img src="logo-small.webp" alt="A&amp;H Cakes logo" width="52" height="52"><span>A&amp;H Cakes</span></a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="links" id="links">
       <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="about.html" aria-current=page>About</a><a href="order.html">Order</a>
@@ -50,12 +52,12 @@
       <h1>A Lahore bakery made with love and care</h1>
       <p>A&amp;H Cakes is run by Amna Hanif in Lahore. Every creation is made to add sweetness to your special moments.</p>
     </div>
-    <div class="stack-pics" aria-hidden="true"><img src="cake-02.jpg" alt="" width="900" height="1200"><img src="cake-13.jpg" alt="" width="900" height="1200"><img src="cake-10.jpg" alt="" width="900" height="1200"></div>
+    <div class="stack-pics" aria-hidden="true"><img src="cake-02.webp" srcset="cake-02-480.webp 480w, cake-02.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="" width="900" height="1200"><img src="cake-13.webp" srcset="cake-13-480.webp 480w, cake-13.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="" width="900" height="1200"><img src="cake-10.webp" srcset="cake-10-480.webp 480w, cake-10.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="" width="900" height="1200"></div>
   </div>
 </section>
 <section class="sec about">
   <div class="wrap">
-    <img class="logo rv" src="logo.png" alt="A&amp;H Cakes logo: a baker in a chef's hat finishing a strawberry cream tart" width="600" height="600">
+    <img class="logo rv" src="logo.webp" alt="A&amp;H Cakes logo: a baker in a chef's hat finishing a strawberry cream tart" width="600" height="600">
     <div class="rv">
       <span class="script">Our story</span>
       <h2>Freshly prepared cakes and treats for every celebration.</h2>
@@ -69,12 +71,12 @@
 <section class="sec" style="background:var(--soft);border-block:1px solid var(--line);padding-bottom:124px">
   <div class="wrap">
     <div class="head rv"><div><span class="script">A taste of our work</span><h2>Baked in our Lahore kitchen</h2></div><p><a href="gallery.html" style="color:var(--accent);font-weight:600">See all cake designs →</a></p></div>
-    <div class="strip rv"><img src="cake-17.jpg" alt="Blue teddy bear two-tier 4th birthday cake" width="900" height="1200" loading="lazy"><img src="cake-16.jpg" alt="Pink rose swirl birthday cake" width="900" height="1200" loading="lazy"><img src="cake-15.jpg" alt="Chocolate birthday cake with cream rosettes" width="900" height="1200" loading="lazy"><img src="cake-12.jpg" alt="White rosette cake with pearls" width="900" height="1200" loading="lazy"></div>
+    <div class="strip rv"><img src="cake-17.webp" srcset="cake-17-480.webp 480w, cake-17.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="Blue teddy bear two-tier 4th birthday cake" width="900" height="1200" loading="lazy"><img src="cake-16.webp" srcset="cake-16-480.webp 480w, cake-16.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="Pink rose swirl birthday cake" width="900" height="1200" loading="lazy"><img src="cake-15.webp" srcset="cake-15-480.webp 480w, cake-15.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="Chocolate birthday cake with cream rosettes" width="900" height="1200" loading="lazy"><img src="cake-12.webp" srcset="cake-12-480.webp 480w, cake-12.webp 900w" sizes="(max-width: 600px) 92vw, 460px" alt="White rosette cake with pearls" width="900" height="1200" loading="lazy"></div>
   </div>
 </section>
 <section class="sec reel">
   <div class="wrap">
-    <div class="phone rv"><video src="reel-01.mp4" poster="reel-01.jpg" autoplay muted loop playsinline aria-label="Video of a white and lilac birthday cake with purple bows"></video></div>
+    <div class="phone rv"><video src="reel-01.mp4" poster="reel-01.webp" autoplay muted loop playsinline aria-label="Video of a white and lilac birthday cake with purple bows"></video></div>
     <div class="rv">
       <span class="script">Watch the magic</span>
       <h2>Every cake is piped and finished by hand.</h2>
@@ -97,7 +99,7 @@
 <footer>
   <div class="wrap">
     <div class="top">
-      <div><a class="brand" href="index.html"><img src="logo-small.png" alt="A&amp;H Cakes logo" width="76" height="76"><span>A&amp;H Cakes</span></a><p class="tag">Creating Sweet Memories</p></div>
+      <div><a class="brand" href="index.html"><img src="logo-small.webp" alt="A&amp;H Cakes logo" width="76" height="76"><span>A&amp;H Cakes</span></a><p class="tag">Creating Sweet Memories</p></div>
       <nav aria-label="Footer"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="order.html">Order</a><a href="https://www.instagram.com/amnahanif.cakes/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@amnahanif.cakes" target="_blank" rel="noopener">TikTok</a></nav>
     </div>
     <div class="bot"><span>© <span id="yr">2026</span> A&amp;H Cakes by Amna Hanif · Custom cakes and desserts in Lahore, Pakistan</span><span>WhatsApp +92 303 4870517 · <a href="mailto:ahcakes1@gmail.com" style="color:inherit">ahcakes1@gmail.com</a></span></div>
