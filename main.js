@@ -56,11 +56,16 @@ if (form) {
   const pre = new URLSearchParams(location.search).get('item');
   if (pre && [...$('fItem').options].some(o => o.text === pre)) $('fItem').value = pre;
   const f = id => $(id).value.trim();
+  const minD = new Date(); minD.setDate(minD.getDate() + 7);
+  $('fDate').min = minD.getFullYear() + '-' + String(minD.getMonth() + 1).padStart(2, '0') + '-' + String(minD.getDate()).padStart(2, '0');
   const build = () => {
     const lines = ["Hi A&H Cakes! I'd like to place an order.", '', 'Name: ' + f('fName'), 'Occasion: ' + f('fOcc'), 'Item: ' + f('fItem')];
-    if (f('fDate')) lines.push('Date needed: ' + f('fDate'));
-    if (f('fSize')) lines.push('Size / servings: ' + f('fSize'));
+    if (f('fDate')) lines.push('Delivery date: ' + f('fDate'));
+    if (f('fSize')) lines.push('Size: ' + f('fSize'));
     if (f('fFlav')) lines.push('Flavour: ' + f('fFlav'));
+    const opts = ['fEgg', 'fSugar'].filter(id => $(id).checked).map(id => $(id).value);
+    if (opts.length) lines.push('Special options: ' + opts.join(', '));
+    if (f('fArea')) lines.push('Delivery area: ' + f('fArea'));
     if (f('fNotes')) lines.push('Design / message: ' + f('fNotes'));
     $('sendBtn').href = wa(lines.join('\n'));
   };
