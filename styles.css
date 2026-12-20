@@ -248,3 +248,23 @@ footer .bot{margin-top:40px;padding-top:22px;border-top:1px solid #4a2f2c;displa
 .payrow{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:6px}
 .paynote{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:6px}
 .contact .payrow{margin-top:2px}
+/* reviews */
+.reviews{background:linear-gradient(180deg,var(--bg),var(--soft))}
+.rev-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:stretch}
+.rev-photo{margin:0;border-radius:28px;overflow:hidden;background:var(--blush);border:1px solid var(--line);box-shadow:0 24px 60px -30px rgba(120,40,55,.35);display:flex;flex-direction:column}
+.rev-photo img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.rev-photo figcaption{padding:14px 20px;font-size:14px;color:var(--muted);background:var(--card)}
+.rev-list{display:flex;flex-direction:column;gap:20px;justify-content:center}
+.rev-card{position:relative;margin:0;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 28px 22px;box-shadow:0 16px 40px -28px rgba(120,40,55,.35)}
+.rev-card .qm{position:absolute;top:-16px;right:22px;color:var(--accent);background:var(--card);border-radius:50%;padding:6px;width:46px;height:46px;border:1px solid var(--line)}
+.rev-card blockquote{margin:0 0 18px;font:500 clamp(20px,2.2vw,24px)/1.4 Fraunces,Georgia,serif;color:var(--ink)}
+.rev-card blockquote p{margin:0 0 6px}
+.rev-card figcaption{display:flex;align-items:center;gap:14px;border-top:1px dashed var(--line);padding-top:16px}
+.rev-card .av{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-weight:600;letter-spacing:.5px}
+.rev-card .who{display:flex;flex-direction:column;line-height:1.3}
+.rev-card .who strong{font-size:17px}
+.rev-card .src{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-top:3px}
+.rev-card .src svg{width:14px;height:14px}
+.rev-note{margin:0;font-size:13px;color:var(--muted)}
+.rev-note a{color:var(--accent);font-weight:600}
+@media (max-width:900px){.rev-grid{grid-template-columns:1fr}.rev-card{padding:24px 20px 18px}}
