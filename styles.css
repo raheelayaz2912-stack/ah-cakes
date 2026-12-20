@@ -268,3 +268,33 @@ footer .bot{margin-top:40px;padding-top:22px;border-top:1px solid #4a2f2c;displa
 .rev-note{margin:0;font-size:13px;color:var(--muted)}
 .rev-note a{color:var(--accent);font-weight:600}
 @media (max-width:900px){.rev-grid{grid-template-columns:1fr}.rev-card{padding:24px 20px 18px}}
+/* prices */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.price-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start}
+.price-box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.price-box h3,.price-card .tag{margin:0 0 14px}
+.tbl-wrap{overflow-x:auto}
+.ptable{width:100%;border-collapse:collapse;font-size:15px;min-width:460px}
+.ptable th,.ptable td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+.ptable thead th{font-size:13px;color:var(--muted);font-weight:600;vertical-align:bottom}
+.ptable thead th small{display:block;color:var(--accent);font-size:12px;font-weight:600;margin-top:2px}
+.ptable tbody th{font-weight:600}
+.ptable td.pr{font-weight:700;color:var(--ink);white-space:nowrap}
+.ptable tbody tr:hover{background:var(--soft)}
+.price-side{display:flex;flex-direction:column;gap:20px}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.price-card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--soft);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.price-card .big{font:600 30px/1.1 Fraunces,Georgia,serif;margin:4px 0 8px;color:var(--ink)}
+.price-card .big small{font:500 15px Outfit,sans-serif;color:var(--muted)}
+.price-card p{margin:0 0 6px;color:var(--muted)}
+.price-card.offer{background:var(--cocoa);border-color:var(--cocoa)}
+.price-card.offer .big{color:var(--on-cocoa)}.price-card.offer p{color:#e9cfd3}
+.price-card.offer .tag{background:var(--accent);color:#fff;border-color:var(--accent)}
+.price-card.offer .btn{margin-top:12px;border-color:var(--on-cocoa);color:var(--on-cocoa);min-height:44px}
+.price-card.offer .btn:hover{background:var(--on-cocoa);color:var(--cocoa)}
+.pstrip{background:var(--blush);border-block:1px solid var(--line);padding:22px 0}
+.pstrip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.pstrip p{margin:0;max-width:52em}
+.pstrip .hl{color:var(--accent);font-weight:600}
+@media (max-width:900px){.price-grid{grid-template-columns:1fr}.price-box{padding:20px 16px}}
+@media (max-width:600px){.ptable{min-width:0;font-size:14px}.ptable .sv{display:none}.ptable th,.ptable td{padding:11px 6px}.ptable thead th small{font-size:11px}}
